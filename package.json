@@ -15,7 +15,7 @@
     "test": "bun test"
   },
   "dependencies": {
-    "hono": "^4.9.7",
+    "hono": "^5.0.0",
     "htmx.org": "^2.0.7"
   },
   "devDependencies": {
